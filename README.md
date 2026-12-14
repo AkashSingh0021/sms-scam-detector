@@ -2,7 +2,7 @@
 
 Paste an SMS message and get a verdict (**Safe**, **Suspicious** or **Scam**), a scam score and warnings about any links in it. Works with English and Hinglish messages, with limited accuracy on Hinglish.
 
-**Live demo:** https://YOUR-PROJECT.vercel.app
+**Live demo:** https://sms-scam-detector-psi.vercel.app/
 
 ## How it works
 
